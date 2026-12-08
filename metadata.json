@@ -1,0 +1,6 @@
+{
+  "name": "RockyByte — Indie Game Marketing",
+  "description": "Helping indie games get seen, played, and remembered. Freelance Steam game marketing, store page audits, short-form video, and launch support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
