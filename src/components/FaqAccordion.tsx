@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
-import type { FaqItem } from '../data/faqAndReviews';
+import type { FaqItem } from '../content/faqAndReviews';
 
 interface FaqAccordionProps {
   items: FaqItem[];

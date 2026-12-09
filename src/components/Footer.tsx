@@ -1,6 +1,6 @@
 import { Mail, MessageSquare } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { NAV_LINKS, SITE_CONFIG } from '../data/siteConfig';
+import { NAV_LINKS, SITE_CONFIG } from '../content/siteConfig';
 import { Logo } from './Logo';
 
 interface FooterProps {

@@ -7,7 +7,7 @@ import {
   PORTFOLIO_CATEGORIES,
   PORTFOLIO_PROJECTS,
   type PortfolioCategory,
-} from '../data/portfolio';
+} from '../content/portfolio';
 
 export function PortfolioPage() {
   const [selectedCategory, setSelectedCategory] = useState<PortfolioCategory>('All');

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { SeoHead } from '../components/SeoHead';
-import { SITE_CONFIG } from '../data/siteConfig';
+import { SITE_CONFIG } from '../content/siteConfig';
 
 export function PrivacyPage() {
   return (

@@ -6,9 +6,9 @@ import { PortraitFrame } from '../components/PortraitFrame';
 import { SeoHead } from '../components/SeoHead';
 import { ServiceCard } from '../components/ServiceCard';
 import { SteamGamesGrid } from '../components/SteamGamesGrid';
-import { CLIENT_TESTIMONIALS, VERIFIED_UPWORK_REVIEW } from '../data/faqAndReviews';
-import { PORTFOLIO_PROJECTS } from '../data/portfolio';
-import { MARKETING_PROCESS_STEPS, SERVICES } from '../data/services';
+import { CLIENT_TESTIMONIALS, VERIFIED_UPWORK_REVIEW } from '../content/faqAndReviews';
+import { PORTFOLIO_PROJECTS } from '../content/portfolio';
+import { MARKETING_PROCESS_STEPS, SERVICES } from '../content/services';
 
 const WHY_ROCKYBYTE_POINTS = [
   {

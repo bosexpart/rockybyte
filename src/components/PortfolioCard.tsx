@@ -1,6 +1,6 @@
 import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import type { PortfolioProject } from '../data/portfolio';
+import type { PortfolioProject } from '../content/portfolio';
 
 interface PortfolioCardProps {
   project: PortfolioProject;

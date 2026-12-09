@@ -6,7 +6,7 @@ import {
   CLIENT_TESTIMONIALS,
   FAQ_ITEMS,
   VERIFIED_UPWORK_REVIEW,
-} from '../data/faqAndReviews';
+} from '../content/faqAndReviews';
 
 const PROJECT_WORKFLOW_STEPS = [
   'Initial enquiry',

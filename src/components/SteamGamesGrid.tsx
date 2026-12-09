@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ArrowUpRight, Gamepad2 } from 'lucide-react';
-import { STEAM_GAMES_DIRECTORY, type SteamGameLink } from '../data/steamGames';
+import { STEAM_GAMES_DIRECTORY, type SteamGameLink } from '../content/steamGames';
 
 function SteamGameCard({ game }: { game: SteamGameLink }) {
   const [imgError, setImgError] = useState(false);

@@ -2,7 +2,7 @@ import { Mail, MessageSquare } from 'lucide-react';
 import { useSearchParams } from 'react-router-dom';
 import { ContactForm } from '../components/ContactForm';
 import { SeoHead } from '../components/SeoHead';
-import { SITE_CONFIG } from '../data/siteConfig';
+import { SITE_CONFIG } from '../content/siteConfig';
 
 interface ContactPageProps {
   onOpenDiscord: () => void;

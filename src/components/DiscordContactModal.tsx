@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Check, Copy, Mail, MessageSquare, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { SITE_CONFIG } from '../data/siteConfig';
+import { SITE_CONFIG } from '../content/siteConfig';
 
 interface DiscordContactModalProps {
   open: boolean;

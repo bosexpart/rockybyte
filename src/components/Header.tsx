@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { NAV_LINKS } from '../data/siteConfig';
+import { NAV_LINKS } from '../content/siteConfig';
 import { Logo } from './Logo';
 
 export function Header() {

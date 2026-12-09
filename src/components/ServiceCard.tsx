@@ -1,6 +1,6 @@
 import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import type { ServiceItem } from '../data/services';
+import type { ServiceItem } from '../content/services';
 
 interface ServiceCardProps {
   service: ServiceItem;

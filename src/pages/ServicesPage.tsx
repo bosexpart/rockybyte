@@ -4,7 +4,7 @@ import { CtaBand } from '../components/CtaBand';
 import { PricingCard } from '../components/PricingCard';
 import { SeoHead } from '../components/SeoHead';
 import { ServiceCard } from '../components/ServiceCard';
-import { SERVICE_PACKAGES, SERVICES } from '../data/services';
+import { SERVICE_PACKAGES, SERVICES } from '../content/services';
 
 export function ServicesPage() {
   return (

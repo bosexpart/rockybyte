@@ -2,7 +2,7 @@ import { ArrowLeft, ArrowRight, CheckCircle2 } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { CtaBand } from '../components/CtaBand';
 import { SeoHead } from '../components/SeoHead';
-import { PORTFOLIO_PROJECTS } from '../data/portfolio';
+import { PORTFOLIO_PROJECTS } from '../content/portfolio';
 
 export function CaseStudyPage() {
   const { slug } = useParams<{ slug: string }>();

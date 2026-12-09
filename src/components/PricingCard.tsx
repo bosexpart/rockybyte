@@ -1,5 +1,5 @@
 import { Check } from 'lucide-react';
-import type { ServicePackage } from '../data/services';
+import type { ServicePackage } from '../content/services';
 
 interface PricingCardProps {
   pkg: ServicePackage;
